@@ -1,0 +1,5 @@
+# IOC feed de ejemplo
+8.8.8.8
+malicious-example.org
+https://malicious-example.org/login
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
